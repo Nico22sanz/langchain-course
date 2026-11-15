@@ -539,12 +539,13 @@ wheels = [
 [[package]]
 name = "langchain-course"
 version = "0.1.0"
-source = { editable = "." }
+source = { virtual = "." }
 dependencies = [
     { name = "black" },
     { name = "isort" },
     { name = "langchain" },
     { name = "langchain-openai" },
+    { name = "langgraph" },
     { name = "python-dotenv" },
 ]
 
@@ -554,6 +555,7 @@ requires-dist = [
     { name = "isort", specifier = ">=9.0.1" },
     { name = "langchain", specifier = ">=1.4.2" },
     { name = "langchain-openai", specifier = ">=1.6.6" },
+    { name = "langgraph", specifier = ">=1.2.12" },
     { name = "python-dotenv", specifier = ">=1.2.3" },
 ]
 
